@@ -1017,7 +1017,18 @@
       "budget": "€1.2M",
       "url": "https://example.com/demo",
       "visible": true
+    },
+    {
+      "id": "call_scraped_1796037380831_mock",
+      "title": "Scraped Demonstrator - Innovation Fund (41)",
+      "programme": "Innovation Fund",
+      "status": "Open",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-30",
+      "budget": "€1.2M",
+      "url": "https://example.com/demo",
+      "visible": true
     }
   ],
-  "timestamp": "2026-11-29T09:59:53.761Z"
+  "timestamp": "2026-11-30T11:16:20.831Z"
 }
